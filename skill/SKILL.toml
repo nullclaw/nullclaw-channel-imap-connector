@@ -1,0 +1,5 @@
+[skill]
+name = "imap-email"
+version = "2.1.0"
+description = "IMAP mailbox operations and delegated external email tracking for nullclaw-channel-imap-connector."
+always = true

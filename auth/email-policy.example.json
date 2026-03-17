@@ -1,0 +1,6 @@
+{
+  "trustedDomains": ["your-company.com"],
+  "trustedAddresses": ["specific-person@external.com"],
+  "untrustedPolicy": "read_only",
+  "delegationRequiresConfirmation": true
+}

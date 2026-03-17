@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc
+*.pyo
+*.sqlite3
+*.db
+state/
+auth/imap-credentials.json
+auth/email-policy.json
